@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const creations = [
+  { img: '/assets/img/gallery/183.jpg', title: 'Signage', text: 'Custom plaques, signs, and panels for a visible and lasting identity.' },
+  { img: '/assets/img/gallery/211.jpg', title: 'Trophies', text: 'Trophies and awards engraved with precision to celebrate important moments.' },
+  { img: '/assets/img/gallery/153.jpg', title: 'Labels', text: 'Custom leather or wood labels for brands, artisans, and creators.' },
+  { img: '/assets/img/gallery/171.jpg', title: 'Cake toppers', text: 'Custom decorations for cakes, weddings, birthdays, and events.' },
+  { img: '/assets/img/gallery/179.jpg', title: 'Decoration', text: 'Decorative objects and wall pieces that give character to your spaces.' },
+  { img: '/assets/img/gallery/230.jpg', title: 'Booths & events', text: 'Displays, engraved objects, and creations for fairs, exhibitions, and events.' },
+];
+const materials = ['Wood', 'Acrylic', 'Leather', 'Mirror', 'Metal', 'And more depending on the project'];
+---
+<BaseLayout title="Laser Labs | ISA Solutions Madagascar" description="Laser engraving and cutting workshop in Antananarivo. Your imagination is the only limit." lang="en" path="/en/laser/">
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="/en/">Home</a> <span>/</span> <span>Laser Labs</span></p>
+      <p class="eyebrow">Service</p>
+      <h1>Laser Labs.</h1>
+      <p class="lead">A laser engraving and cutting workshop. Your imagination is the only limit.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="detail-block reveal">
+        <p class="eyebrow">Custom creations</p>
+        <h2>We turn your ideas into real objects.</h2>
+        <p>Laser Labs is ISA Solutions' laser engraving and cutting workshop. We create custom pieces for individuals and businesses: decorative objects, signage, gifts, prototypes, and much more.</p>
+        <p>With the precision of laser technology, we work with different materials to bring your concepts to life, from prototype to finished piece.</p>
+        <div class="material-tags">{materials.map((m) => <span class="material-tag">{m}</span>)}</div>
+      </div>
+      <div class="info-panel reveal reveal-delay-1">
+        <h3>At a glance</h3>
+        <div class="info-row"><span class="info-label">Service</span><span class="info-value">Laser engraving and cutting workshop</span></div>
+        <div class="info-row"><span class="info-label">For</span><span class="info-value">Individuals and professionals</span></div>
+        <div class="info-row"><span class="info-label">Creations</span><span class="info-value">Signage, trophies, decor, labels, gifts, prototypes</span></div>
+        <div class="info-row"><span class="info-label">Location</span><span class="info-value">Antananarivo, Madagascar</span></div>
+        <div style="margin-top: 28px;"><a class="btn btn-primary" href="/en/contact/">Talk about your idea</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header reveal">
+        <div>
+          <p class="eyebrow">What we make</p>
+          <h2 class="section-title">Concrete creations, <span class="accent">built to last.</span></h2>
+        </div>
+        <p class="section-lead">A few examples of what we can design and make in the workshop.</p>
+      </div>
+      <div class="showcase-grid">
+        {creations.map((item) => (
+          <article class="showcase-card reveal">
+            <div class="showcase-media"><img src={item.img} alt={item.title} loading="lazy" /></div>
+            <div class="showcase-body"><h3>{item.title}</h3><p>{item.text}</p></div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-feature">
+      <div class="split-feature-media reveal"><img src="/assets/img/home/laser-cover.jpg" alt="Laser cutting in action" loading="lazy" /></div>
+      <div class="split-feature-content reveal reveal-delay-1">
+        <p class="eyebrow">How it works</p>
+        <h2 class="section-title">From idea to finished piece.</h2>
+        <div class="step-list">
+          <div class="step-item"><span class="step-num">01</span><div><h4>Share your idea</h4><p>A sketch, a logo, an inspiration, or a specific need: we start from what you have.</p></div></div>
+          <div class="step-item"><span class="step-num">02</span><div><h4>We prepare the design</h4><p>We adapt the design to the material and use for a clean, precise result.</p></div></div>
+          <div class="step-item"><span class="step-num">03</span><div><h4>We engrave and cut</h4><p>The laser machine produces the piece with precision, then we finish it carefully.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="contact-band reveal">
+        <div>
+          <p class="eyebrow">Laser Labs</p>
+          <h2>Got something to engrave?<br />Let's make it real.</h2>
+          <p>Tell us about your project: a custom object, signage, a gift, or a series for your brand.</p>
+        </div>
+        <div class="contact-band-actions">
+          <a class="btn btn-primary" href="/en/contact/">Request a quote</a>
+          <a class="btn btn-ghost-light" href="tel:+261349887171">+261 34 98 871 71</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

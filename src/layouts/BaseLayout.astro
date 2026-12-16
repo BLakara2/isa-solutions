@@ -1,0 +1,160 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  lang?: 'fr' | 'en';
+  path?: string;
+}
+
+const {
+  title,
+  description = 'ISA Solutions - Solutions techniques et technologiques à Madagascar.',
+  lang = 'fr',
+  path = '/'
+} = Astro.props;
+
+const nav = lang === 'fr'
+  ? [
+      { href: '/fr/', label: 'Accueil' },
+      { href: '/fr/outsourcing/', label: 'Outsourcing' },
+      { href: '/fr/papercut/', label: 'PaperCut' },
+      { href: '/fr/laser/', label: 'Laser Labs' },
+      { href: '/fr/contact/', label: 'Contact' },
+    ]
+  : [
+      { href: '/en/', label: 'Home' },
+      { href: '/en/outsourcing/', label: 'Outsourcing' },
+      { href: '/en/papercut/', label: 'PaperCut' },
+      { href: '/en/laser/', label: 'Laser Labs' },
+      { href: '/en/contact/', label: 'Contact' },
+    ];
+
+const home = lang === 'fr' ? '/fr/' : '/en/';
+const altLang = lang === 'fr' ? { href: path.replace('/fr/', '/en/'), label: 'EN' } : { href: path.replace('/en/', '/fr/'), label: 'FR' };
+const currentLang = { href: path, label: lang.toUpperCase() };
+const frHref = lang === 'fr' ? path : path.replace('/en/', '/fr/');
+const enHref = lang === 'en' ? path : path.replace('/fr/', '/en/');
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet" />
+  <title>{title}</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href={home} aria-label="ISA Solutions">
+        <span class="brand-mark">ISA</span>
+        <span class="brand-name">ISA <span class="brand-accent">Solutions</span></span>
+      </a>
+      <ul class="nav-links">
+        {nav.map((item) => (
+          <li><a href={item.href} class={path === item.href ? 'active' : ''}>{item.label}</a></li>
+        ))}
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switch" aria-label="Language switch">
+          <a href={frHref} class={lang === 'fr' ? 'active' : ''}>FR</a>
+          <span>/</span>
+          <a href={enHref} class={lang === 'en' ? 'active' : ''}>EN</a>
+        </div>
+        <a class="nav-cta" href={lang === 'fr' ? '/fr/contact/' : '/en/contact/'}>
+          {lang === 'fr' ? 'Nous contacter' : 'Contact us'}
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div>
+          <p class="eyebrow eyebrow-light">{lang === 'fr' ? 'Prêt à démarrer ?' : 'Ready to start?'}</p>
+          <h2 class="footer-title">{lang === 'fr' ? "Créons quelque chose de solide." : "Let's build something solid."}</h2>
+        </div>
+        <a class="footer-cta-link" href={lang === 'fr' ? '/fr/contact/' : '/en/contact/'}>
+          <span>{lang === 'fr' ? 'Parlons-en' : "Let's talk"}</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href={home}>
+            <span class="brand-mark">ISA</span>
+            <span class="brand-name">ISA <span class="brand-accent">Solutions</span></span>
+          </a>
+          <p>{lang === 'fr'
+            ? "Startup malgache proposant des solutions techniques et technologiques sur divers domaines d'expertise."
+            : "A Malagasy startup offering technical and technological solutions across diverse areas of expertise."}</p>
+          <div class="socials">
+            <a class="social" href="https://www.facebook.com/isasolutions.mg" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06Z"/></svg>
+            </a>
+            <a class="social" href="https://www.linkedin.com/company/isa-solutions-madagascar/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>{lang === 'fr' ? 'Navigation' : 'Navigation'}</h4>
+          <ul>
+            {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>{lang === 'fr' ? 'Services' : 'Services'}</h4>
+          <ul>
+            <li><a href={lang === 'fr' ? '/fr/outsourcing/' : '/en/outsourcing/'}>Outsourcing</a></li>
+            <li><a href={lang === 'fr' ? '/fr/papercut/' : '/en/papercut/'}>PaperCut</a></li>
+            <li><a href={lang === 'fr' ? '/fr/laser/' : '/en/laser/'}>Laser Labs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li><span class="footer-label">{lang === 'fr' ? 'Adresse' : 'Address'}</span>Lot VB5A Faliarivo Ambanidia<br />(près de Fiavo Hotel Ambatoroka)<br />101 Antananarivo, Madagascar</li>
+            <li><span class="footer-label">{lang === 'fr' ? 'Téléphone' : 'Phone'}</span><a href="tel:+261349887171">+261 34 98 871 71</a></li>
+            <li><span class="footer-label">Email</span><a href="mailto:contact@isasolutions.mg">contact@isasolutions.mg</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© {new Date().getFullYear()} ISA Solutions. {lang === 'fr' ? 'Tous droits réservés.' : 'All rights reserved.'}</span>
+        <div class="footer-bottom-right">
+          <span>Antananarivo, Madagascar</span>
+          <span class="footer-dot"></span>
+          <a href={frHref} class={lang === 'fr' ? 'active-lang' : ''}>FR</a>
+          <a href={enHref} class={lang === 'en' ? 'active-lang' : ''}>EN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const els = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach((el) => io.observe(el));
+  </script>
+</body>
+</html>

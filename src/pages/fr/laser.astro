@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const creations = [
+  { img: '/assets/img/gallery/183.jpg', title: 'Signalétique', text: 'Plaques, enseignes et panneaux personnalisés pour une identité visible et durable.' },
+  { img: '/assets/img/gallery/211.jpg', title: 'Trophées', text: 'Trophées et distinctions gravés avec précision pour marquer les moments importants.' },
+  { img: '/assets/img/gallery/153.jpg', title: 'Étiquettes', text: 'Étiquettes en cuir ou en bois personnalisées pour marques, artisans et créateurs.' },
+  { img: '/assets/img/gallery/171.jpg', title: 'Cake toppers', text: 'Décorations sur mesure pour gâteaux, mariages, anniversaires et événements.' },
+  { img: '/assets/img/gallery/179.jpg', title: 'Décoration', text: 'Objets décoratifs et pièces murales qui donnent du caractère à vos espaces.' },
+  { img: '/assets/img/gallery/230.jpg', title: 'Stands & événements', text: 'Présentoirs, objets gravés et créations pour salons, foires et événements.' },
+];
+
+const materials = ['Bois', 'Acrylique', 'Cuir', 'Miroir', 'Métal', 'Et plus selon le projet'];
+---
+<BaseLayout
+  title="Laser Labs | ISA Solutions Madagascar"
+  description="Atelier de gravure et découpe laser à Antananarivo. Votre imagination est la seule limite."
+  lang="fr"
+  path="/fr/laser/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="/fr/">Accueil</a> <span>/</span> <span>Laser Labs</span></p>
+      <p class="eyebrow">Service</p>
+      <h1>Laser Labs.</h1>
+      <p class="lead">Atelier de gravure et découpe laser. Votre imagination est la seule limite.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="detail-block reveal">
+        <p class="eyebrow">Création sur mesure</p>
+        <h2>On transforme vos idées en objets réels.</h2>
+        <p>
+          Laser Labs est l'atelier de gravure et de découpe laser d'ISA Solutions. Nous réalisons des créations personnalisées pour les particuliers et les professionnels : objets décoratifs, signalétique, cadeaux, prototypes et bien plus.
+        </p>
+        <p>
+          Avec la précision du laser, nous travaillons différents matériaux pour donner vie à vos concepts, du prototype à la pièce finie.
+        </p>
+        <div class="material-tags">
+          {materials.map((m) => <span class="material-tag">{m}</span>)}
+        </div>
+      </div>
+      <div class="info-panel reveal reveal-delay-1">
+        <h3>En bref</h3>
+        <div class="info-row"><span class="info-label">Service</span><span class="info-value">Atelier de gravure et découpe laser</span></div>
+        <div class="info-row"><span class="info-label">Pour qui</span><span class="info-value">Particuliers et professionnels</span></div>
+        <div class="info-row"><span class="info-label">Créations</span><span class="info-value">Signalétique, trophées, décoration, étiquettes, cadeaux, prototypes</span></div>
+        <div class="info-row"><span class="info-label">Lieu</span><span class="info-value">Antananarivo, Madagascar</span></div>
+        <div style="margin-top: 28px;"><a class="btn btn-primary" href="/fr/contact/">Parler de votre idée</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header reveal">
+        <div>
+          <p class="eyebrow">Ce que nous réalisons</p>
+          <h2 class="section-title">Des créations concrètes, <span class="accent">faites pour durer.</span></h2>
+        </div>
+        <p class="section-lead">Quelques exemples de ce que nous pouvons concevoir et fabriquer dans l'atelier.</p>
+      </div>
+      <div class="showcase-grid">
+        {creations.map((item) => (
+          <article class="showcase-card reveal">
+            <div class="showcase-media">
+              <img src={item.img} alt={item.title} loading="lazy" />
+            </div>
+            <div class="showcase-body">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-feature">
+      <div class="split-feature-media reveal">
+        <img src="/assets/img/home/laser-cover.jpg" alt="Découpe laser en action" loading="lazy" />
+      </div>
+      <div class="split-feature-content reveal reveal-delay-1">
+        <p class="eyebrow">Comment ça marche</p>
+        <h2 class="section-title">De l'idée à la pièce finie.</h2>
+        <div class="step-list">
+          <div class="step-item"><span class="step-num">01</span><div><h4>Vous partagez votre idée</h4><p>Un croquis, un logo, une inspiration ou un besoin précis : on part de ce que vous avez.</p></div></div>
+          <div class="step-item"><span class="step-num">02</span><div><h4>Nous préparons la création</h4><p>On adapte le design au matériau et à l'usage pour un résultat propre et précis.</p></div></div>
+          <div class="step-item"><span class="step-num">03</span><div><h4>On grave et on découpe</h4><p>La machine laser réalise la pièce avec précision, puis nous finissons le rendu.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="contact-band reveal">
+        <div>
+          <p class="eyebrow">Laser Labs</p>
+          <h2>Une idée à graver ?<br />On la réalise.</h2>
+          <p>Parlez-nous de votre projet : objet personnalisé, signalétique, cadeau ou série pour votre marque.</p>
+        </div>
+        <div class="contact-band-actions">
+          <a class="btn btn-primary" href="/fr/contact/">Demander un devis</a>
+          <a class="btn btn-ghost-light" href="tel:+261349887171">+261 34 98 871 71</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

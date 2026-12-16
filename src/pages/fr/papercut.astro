@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const benefits = [
+  { title: 'Suivi des impressions', text: "Visualisez qui imprime, quoi et combien, pour garder une vue claire sur l'utilisation réelle." },
+  { title: 'Réduction des coûts', text: "Limitez le gaspillage papier et les impressions inutiles grâce à des règles et des quotas." },
+  { title: 'Sécurité & contrôle', text: "Sécurisez l'accès aux impressions et encadrez les usages selon vos besoins." },
+  { title: 'Simplicité au quotidien', text: "Une expérience d'impression plus fluide pour les utilisateurs et pour l'administration." },
+];
+---
+<BaseLayout
+  title="PaperCut | ISA Solutions Madagascar"
+  description="Le logiciel qui vous permet d'imprimer en toute simplicité tout en respectant la planète."
+  lang="fr"
+  path="/fr/papercut/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="/fr/">Accueil</a> <span>/</span> <span>PaperCut</span></p>
+      <p class="eyebrow">Service</p>
+      <h1>PaperCut.</h1>
+      <p class="lead">Gérez votre impression plus efficacement avec le bon logiciel. PaperCut est le logiciel qui vous permet d'imprimer en toute simplicité tout en respectant la planète.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="detail-block reveal">
+        <p class="eyebrow">Impression maîtrisée</p>
+        <h2>Moins de gaspillage, plus de contrôle.</h2>
+        <p>PaperCut aide les organisations à reprendre le contrôle de leur environnement d'impression. La solution permet de suivre, gérer et sécuriser les impressions tout en réduisant les coûts et l'impact environnemental.</p>
+        <p>ISA Solutions vous accompagne dans la mise en place de PaperCut pour simplifier la gestion de vos impressions au quotidien.</p>
+        <ul class="feature-list">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Suivi et gestion centralisée des impressions</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Réduction des coûts et du gaspillage papier</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Une impression plus simple pour les utilisateurs</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Une démarche plus responsable pour l'environnement</span></li>
+        </ul>
+      </div>
+      <div class="info-panel reveal reveal-delay-1">
+        <h3>En bref</h3>
+        <div class="info-row"><span class="info-label">Service</span><span class="info-value">Revente & intégration PaperCut</span></div>
+        <div class="info-row"><span class="info-label">Objectif</span><span class="info-value">Simplifier et optimiser la gestion d'impression</span></div>
+        <div class="info-row"><span class="info-label">Bénéfice</span><span class="info-value">Économies, contrôle et démarche écoresponsable</span></div>
+        <div class="info-row"><span class="info-label">Lieu</span><span class="info-value">Antananarivo, Madagascar</span></div>
+        <div style="margin-top: 28px;"><a class="btn btn-primary" href="/fr/contact/">Demander des informations</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header reveal">
+        <div>
+          <p class="eyebrow">Ce que PaperCut apporte</p>
+          <h2 class="section-title">Une impression plus <span class="accent">intelligente.</span></h2>
+        </div>
+        <p class="section-lead">Des outils concrets pour mieux gérer votre parc d'impression au quotidien.</p>
+      </div>
+      <div class="offer-grid">
+        {benefits.map((item, i) => (
+          <article class="offer-card reveal">
+            <span class="offer-num">0{i + 1}</span>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-feature reverse">
+      <div class="split-feature-media reveal">
+        <img src="/assets/img/home/views-dashboard-ui-02.jpg" alt="Tableau de bord de gestion d'impression" loading="lazy" />
+      </div>
+      <div class="split-feature-content reveal reveal-delay-1">
+        <p class="eyebrow">Pour quels besoins ?</p>
+        <h2 class="section-title">Idéal pour les organisations qui veulent reprendre la main.</h2>
+        <div class="step-list">
+          <div class="step-item"><span class="step-num">01</span><div><h4>Écoles & établissements</h4><p>Encadrez les impressions des élèves et du personnel avec des règles simples.</p></div></div>
+          <div class="step-item"><span class="step-num">02</span><div><h4>Entreprises & bureaux</h4><p>Suivez les volumes, réduisez les coûts et sécurisez les documents imprimés.</p></div></div>
+          <div class="step-item"><span class="step-num">03</span><div><h4>Équipes IT</h4><p>Administrez l'impression depuis une solution claire, centralisée et plus facile à piloter.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="contact-band reveal">
+        <div>
+          <p class="eyebrow">PaperCut</p>
+          <h2>Mieux gérer vos impressions,<br />ça commence ici.</h2>
+          <p>On vous aide à mettre en place une solution adaptée à votre organisation.</p>
+        </div>
+        <div class="contact-band-actions">
+          <a class="btn btn-primary" href="/fr/contact/">Parler à ISA Solutions</a>
+          <a class="btn btn-ghost-light" href="mailto:contact@isasolutions.mg">contact@isasolutions.mg</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

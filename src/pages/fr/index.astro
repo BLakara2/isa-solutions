@@ -1,0 +1,272 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const clients = [
+  { name: 'CANAL+', url: 'https://www.canalplus-madagascar.com/', logo: '/assets/img/clients/canal+.svg' },
+  { name: 'Webhelp', url: 'https://job.webhelp.mg/', logo: '/assets/img/clients/webhelp.jpg' },
+  { name: 'American School of Antananarivo', url: 'https://asamadagascar.org/', logo: '/assets/img/clients/american-school-antananarivo.png' },
+  { name: "Trait d'Union France-Madagascar", url: 'https://www.trait-d-union.org/', logo: '/assets/img/clients/trait-d-union.png' },
+  { name: 'BOA Madagascar', url: 'https://boamadagascar.com/', logo: '/assets/img/clients/boa-madagascar.png' },
+  { name: 'Ephatta', url: 'https://www.ephatta.com/', logo: '/assets/img/clients/ephatta.png' },
+  { name: "Regina's Company", url: 'https://www.facebook.com/reginascompany.mdg', logo: '/assets/img/clients/reginas-company.jpg' },
+  { name: 'Voahary MDG', url: 'https://www.facebook.com/profile.php?id=100063567822819', logo: '/assets/img/clients/voahary.jpg' },
+  { name: 'MED', url: 'https://www.facebook.com/MAdagascarEntreprisesDeveloppement', logo: '/assets/img/clients/med.png' },
+  { name: 'Armonia', url: 'https://www.facebook.com/profile.php?id=100057549544978', logo: '/assets/img/clients/armonia.jpg' },
+  { name: 'Manjarano Lodge & Spa', url: 'https://manjarano.com', logo: '/assets/img/clients/manjarano.svg' },
+];
+
+const services = [
+  {
+    num: '01',
+    title: 'Outsourcing',
+    href: '/fr/outsourcing/',
+    desc: "Nous sommes une Entreprise de Services Numériques basée à Madagascar. Nous montons des équipes de développeurs web et logiciels pour nos clients, essentiellement basés en Europe."
+  },
+  {
+    num: '02',
+    title: 'PaperCut',
+    href: '/fr/papercut/',
+    desc: "Gérez votre impression plus efficacement avec le bon logiciel. PaperCut est une solution qui vous permet d'imprimer en toute simplicité tout en respectant la planète."
+  },
+  {
+    num: '03',
+    title: 'Laser Labs',
+    href: '/fr/laser/',
+    desc: "Atelier de gravure et découpe laser. Votre imagination est la seule limite : nous donnons vie à vos idées sur bois, acrylique, cuir et bien d'autres matériaux."
+  }
+];
+---
+<BaseLayout
+  title="ISA Solutions Madagascar | Solutions techniques & technologiques"
+  description="ISA SOLUTIONS est une startup proposant des solutions techniques et technologiques sur divers domaines d'expertise à Madagascar."
+  lang="fr"
+  path="/fr/"
+>
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true"></div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container hero-inner">
+      <div class="hero-top">
+        <div>
+          <p class="eyebrow reveal">Startup basée à Madagascar</p>
+          <h1 class="reveal reveal-delay-1">
+            Nous créons<br />
+            des solutions<br />
+            <span class="accent">qui comptent.</span>
+          </h1>
+        </div>
+        <div class="hero-right reveal reveal-delay-2">
+          <p class="hero-tagline">« Votre imagination est la seule limite. »</p>
+          <p class="hero-lead">
+            ISA Solutions accompagne les entreprises avec des solutions techniques et technologiques adaptées :
+            outsourcing, gestion d'impression avec PaperCut et créations laser sur mesure.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/fr/contact/">
+              Démarrer un projet
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-ghost-light" href="#services">Explorer les services</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom reveal reveal-delay-3">
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">03<span class="accent">.</span></span>
+            <span class="stat-label">Domaines d'expertise complémentaires</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Tana<span class="accent">.</span></span>
+            <span class="stat-label">Basés à Antananarivo, Madagascar</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100<span class="accent">%</span></span>
+            <span class="stat-label">Approche sur mesure pour chaque projet</span>
+          </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+          <span class="scroll-line"></span>
+          <span>Défiler</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">Outsourcing</span>
+      <span class="marquee-item">Développement web</span>
+      <span class="marquee-item">PaperCut</span>
+      <span class="marquee-item">Laser Labs</span>
+      <span class="marquee-item">Gravure laser</span>
+      <span class="marquee-item">Solutions techniques</span>
+      <span class="marquee-item">Madagascar</span>
+      <span class="marquee-item">Outsourcing</span>
+      <span class="marquee-item">Développement web</span>
+      <span class="marquee-item">PaperCut</span>
+      <span class="marquee-item">Laser Labs</span>
+      <span class="marquee-item">Gravure laser</span>
+      <span class="marquee-item">Solutions techniques</span>
+      <span class="marquee-item">Madagascar</span>
+      <span class="marquee-item">Outsourcing</span>
+      <span class="marquee-item">Développement web</span>
+      <span class="marquee-item">PaperCut</span>
+      <span class="marquee-item">Laser Labs</span>
+      <span class="marquee-item">Gravure laser</span>
+      <span class="marquee-item">Solutions techniques</span>
+      <span class="marquee-item">Madagascar</span>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="services-header">
+        <div class="reveal">
+          <p class="eyebrow">Nos services</p>
+          <h2 class="section-title">Ce que nous <span class="accent">faisons</span> le mieux.</h2>
+        </div>
+        <p class="section-lead reveal reveal-delay-1">
+          Trois expertises complémentaires, une même exigence : apporter des solutions concrètes, fiables et adaptées à vos besoins.
+        </p>
+      </div>
+
+      <div class="service-cards-visual">
+        <a class="service-visual reveal" href="/fr/outsourcing/">
+          <div class="service-visual-bg" style="background-image:url('/assets/img/home/laptop-outsourcing-background.jpg')"></div>
+          <div class="service-visual-top">
+            <span class="service-visual-num">01</span>
+            <span class="service-visual-icon"><img src="/assets/img/icons/outsourcing-white.svg" alt="" /></span>
+          </div>
+          <div class="service-visual-content">
+            <h3>Outsourcing</h3>
+            <p>Équipes de développeurs web et logiciels dédiées pour vos projets, depuis Madagascar.</p>
+            <span class="service-visual-link">Découvrir <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></span>
+          </div>
+        </a>
+
+        <a class="service-visual reveal reveal-delay-1" href="/fr/papercut/">
+          <div class="service-visual-bg" style="background-image:url('/assets/img/home/views-dashboard-ui-02.jpg')"></div>
+          <div class="service-visual-top">
+            <span class="service-visual-num">02</span>
+            <span class="service-visual-icon"><img src="/assets/img/icons/papercut.svg" alt="" /></span>
+          </div>
+          <div class="service-visual-content">
+            <h3>PaperCut</h3>
+            <p>Gérez vos impressions simplement, en toute sécurité, tout en respectant la planète.</p>
+            <span class="service-visual-link">Découvrir <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></span>
+          </div>
+        </a>
+
+        <a class="service-visual reveal reveal-delay-2" href="/fr/laser/">
+          <div class="service-visual-bg" style="background-image:url('/assets/img/home/laser-cover.jpg')"></div>
+          <div class="service-visual-top">
+            <span class="service-visual-num">03</span>
+            <span class="service-visual-icon"><img src="/assets/img/icons/laser-cutting-white.svg" alt="" /></span>
+          </div>
+          <div class="service-visual-content">
+            <h3>Laser Labs</h3>
+            <p>Gravure et découpe laser sur mesure. Votre imagination est la seule limite.</p>
+            <span class="service-visual-link">Découvrir <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-card-main">
+          <div class="about-big-text">ISA</div>
+          <h3>Technique, créativité, proximité.</h3>
+          <p>
+            Une équipe basée à Antananarivo, au service de projets locaux et internationaux, avec une approche humaine et pragmatique.
+          </p>
+        </div>
+        <div class="about-float">
+          <span class="big">MG</span>
+          <span>Antananarivo,<br />Madagascar</span>
+        </div>
+      </div>
+
+      <div class="about-content reveal reveal-delay-1">
+        <p class="eyebrow">Pourquoi ISA Solutions</p>
+        <h2 class="section-title">Un partenaire fiable, <span class="accent">pas juste un prestataire.</span></h2>
+        <p class="section-lead">
+          ISA SOLUTIONS est une startup proposant des solutions techniques et technologiques sur divers domaines d'expertise. Nous mettons notre savoir-faire au service de projets qui ont besoin de clarté, de réactivité et de qualité.
+        </p>
+
+        <div class="value-list">
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <div>
+              <h4>Solutions sur mesure</h4>
+              <p>Chaque projet est différent. Nous adaptons notre approche à vos objectifs, vos contraintes et votre contexte.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Accompagnement humain</h4>
+              <p>Une collaboration simple, directe et réactive, avec une équipe engagée à vos côtés.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2Z"/></svg>
+            </div>
+            <div>
+              <h4>Qualité & fiabilité</h4>
+              <p>Du développement logiciel à la fabrication laser, nous visons un résultat propre, utile et durable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="clients-header reveal">
+        <div>
+          <p class="eyebrow">Ils nous font confiance</p>
+          <h2 class="section-title">Des clients qui nous inspirent.</h2>
+        </div>
+        <p class="section-lead">Des organisations locales et internationales nous confient leurs projets.</p>
+      </div>
+      <div class="clients-grid reveal reveal-delay-1">
+        {clients.map((client) => (
+          <a class="client-logo" href={client.url} target="_blank" rel="noopener noreferrer" title={client.name} aria-label={client.name}>
+            <img src={client.logo} alt={client.name} loading="lazy" />
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="contact-band reveal">
+        <div>
+          <p class="eyebrow">Parlons de votre projet</p>
+          <h2>Vous avez une idée.<br />Construisons-la ensemble.</h2>
+          <p>
+            Besoin de plus d'informations concernant nos activités ? N'hésitez pas à nous contacter par email, par téléphone ou via notre formulaire.
+          </p>
+        </div>
+        <div class="contact-band-actions">
+          <a class="btn btn-primary" href="/fr/contact/">Nous contacter</a>
+          <a class="btn btn-ghost-light" href="tel:+261349887171">+261 34 98 871 71</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

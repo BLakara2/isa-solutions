@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const services = [
+  { title: 'Développement web', text: 'Sites, applications web et outils métiers conçus pour répondre à vos besoins réels.' },
+  { title: 'Logiciels sur mesure', text: 'Applications adaptées à vos processus internes pour gagner du temps et en efficacité.' },
+  { title: 'Équipes dédiées', text: 'Des développeurs qui s’intègrent à votre façon de travailler, en renfort de vos équipes.' },
+  { title: 'Maintenance & évolution', text: 'Suivi, corrections et améliorations continues pour faire vivre vos produits.' },
+];
+---
+<BaseLayout
+  title="Outsourcing | ISA Solutions Madagascar"
+  description="Nous sommes une Entreprise de Services Numériques basée à Madagascar. Nous montons des équipes de développeurs web et logiciels pour nos clients."
+  lang="fr"
+  path="/fr/outsourcing/"
+>
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="/fr/">Accueil</a> <span>/</span> <span>Outsourcing</span></p>
+      <p class="eyebrow">Service</p>
+      <h1>Outsourcing.</h1>
+      <p class="lead">Nous sommes une Entreprise de Services Numériques basée à Madagascar. Nous montons des équipes de développeurs web et logiciels pour nos clients, essentiellement basés en Europe.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container detail-grid">
+      <div class="detail-block reveal">
+        <p class="eyebrow">Votre équipe, à distance</p>
+        <h2>Des talents malgaches au service de vos projets.</h2>
+        <p>ISA Solutions vous aide à constituer des équipes de développement dédiées, capables de s'intégrer à vos méthodes de travail. Nous accompagnons nos clients dans la réalisation de leurs projets web et logiciels, avec un souci constant de qualité et de réactivité.</p>
+        <p>Basés à Antananarivo, nous offrons un cadre de collaboration fiable et flexible, adapté aux entreprises qui souhaitent renforcer leurs capacités techniques.</p>
+        <ul class="feature-list">
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Équipes de développeurs web et logiciels dédiées</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Collaboration adaptée aux clients basés en Europe</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Accompagnement technique sur mesure selon vos besoins</span></li>
+          <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><span>Une équipe basée à Antananarivo, Madagascar</span></li>
+        </ul>
+      </div>
+      <div class="info-panel reveal reveal-delay-1">
+        <h3>En bref</h3>
+        <div class="info-row"><span class="info-label">Service</span><span class="info-value">Outsourcing / ESN</span></div>
+        <div class="info-row"><span class="info-label">Expertise</span><span class="info-value">Développement web et logiciels</span></div>
+        <div class="info-row"><span class="info-label">Clients</span><span class="info-value">Entreprises principalement basées en Europe</span></div>
+        <div class="info-row"><span class="info-label">Localisation</span><span class="info-value">Antananarivo, Madagascar</span></div>
+        <div style="margin-top: 28px;"><a class="btn btn-primary" href="/fr/contact/">Discuter de votre projet</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header reveal">
+        <div>
+          <p class="eyebrow">Ce que nous prenons en charge</p>
+          <h2 class="section-title">Des compétences concrètes pour <span class="accent">vos projets.</span></h2>
+        </div>
+        <p class="section-lead">Nous vous aidons à avancer plus vite, avec une équipe fiable et impliquée.</p>
+      </div>
+      <div class="offer-grid">
+        {services.map((item, i) => (
+          <article class="offer-card reveal">
+            <span class="offer-num">0{i + 1}</span>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-feature">
+      <div class="split-feature-media reveal">
+        <img src="/assets/img/home/laptop-outsourcing-background.jpg" alt="Développement web et logiciel" loading="lazy" />
+      </div>
+      <div class="split-feature-content reveal reveal-delay-1">
+        <p class="eyebrow">Notre façon de travailler</p>
+        <h2 class="section-title">Une collaboration simple et efficace.</h2>
+        <div class="step-list">
+          <div class="step-item"><span class="step-num">01</span><div><h4>Comprendre votre besoin</h4><p>On clarifie vos objectifs, vos contraintes et le rôle attendu de l'équipe.</p></div></div>
+          <div class="step-item"><span class="step-num">02</span><div><h4>Mettre en place la bonne équipe</h4><p>Nous constituons une équipe adaptée à votre projet et à votre mode de travail.</p></div></div>
+          <div class="step-item"><span class="step-num">03</span><div><h4>Construire et faire évoluer</h4><p>On développe, on communique, on améliore — avec un suivi régulier et transparent.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="contact-band reveal">
+        <div>
+          <p class="eyebrow">Outsourcing</p>
+          <h2>Besoin de renforcer<br />votre équipe ?</h2>
+          <p>Discutons de votre projet et voyons comment nous pouvons vous accompagner.</p>
+        </div>
+        <div class="contact-band-actions">
+          <a class="btn btn-primary" href="/fr/contact/">Nous contacter</a>
+          <a class="btn btn-ghost-light" href="mailto:contact@isasolutions.mg">contact@isasolutions.mg</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
